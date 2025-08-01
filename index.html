@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWD United - Learning Together</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">
+                <i class="fas fa-heart"></i>
+                PWD United
+            </h1>
+            <p class="tagline">Learning Together, Growing Together</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            
+            <section class="welcome-section">
+                <h2>Welcome to Our Learning Adventure!</h2>
+                <p>Choose a topic below to learn about different abilities and how we can all support each other.</p>
+            </section>
+
+            <section class="topics-section">
+                <h2>Choose Your Learning Topic</h2>
+                <div class="topics-grid">
+                    
+                    <div class="topic-card" data-topic="colorblindness">
+                        <div class="topic-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Color Blindness</h3>
+                        <p>Learn about how some people see colors differently</p>
+                        <button class="learn-btn">Start Learning</button>
+                    </div>
+
+                    <div class="topic-card" data-topic="hearing">
+                        <div class="topic-icon">
+                            <i class="fas fa-ear"></i>
+                        </div>
+                        <h3>Hearing Impairment</h3>
+                        <p>Discover how some people communicate differently</p>
+                        <button class="learn-btn">Start Learning</button>
+                    </div>
+
+                    <div class="topic-card" data-topic="vision">
+                        <div class="topic-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Vision Impairment</h3>
+                        <p>Explore how some people experience the world</p>
+                        <button class="learn-btn">Start Learning</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="learning-content" id="colorblindness-content">
+                <div class="content-header">
+                    <button class="back-btn"><i class="fas fa-arrow-left"></i> Back to Topics</button>
+                    <h2><i class="fas fa-palette"></i> Color Blindness</h2>
+                </div>
+                
+                <div class="content-sections">
+                    <div class="content-section">
+                        <h3>What is Color Blindness?</h3>
+                        <p>Color blindness means some people see colors differently than others. It's like having a special way of seeing the world!</p>
+                        <div class="fun-fact">
+                            <i class="fas fa-lightbulb"></i>
+                            <strong>Fun Fact:</strong> About 1 in 12 boys and 1 in 200 girls have some form of color blindness.
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>How Can We Help?</h3>
+                        <ul class="help-list">
+                            <li><i class="fas fa-check-circle"></i> Use both colors AND words when describing things</li>
+                            <li><i class="fas fa-check-circle"></i> Don't just say "the red button" - say "the red button on the left"</li>
+                            <li><i class="fas fa-check-circle"></i> Use different shapes and patterns, not just colors</li>
+                            <li><i class="fas fa-check-circle"></i> Be patient and explain things clearly</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Let's Practice!</h3>
+                        <div class="practice-activity">
+                            <p>Look at these traffic lights. What would you do if you couldn't see the colors?</p>
+                            <div class="traffic-light-demo">
+                                <div class="light red"></div>
+                                <div class="light yellow"></div>
+                                <div class="light green"></div>
+                            </div>
+                            <p class="activity-hint">Hint: Traffic lights also have different positions - red is always on top!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="learning-content" id="hearing-content">
+                <div class="content-header">
+                    <button class="back-btn"><i class="fas fa-arrow-left"></i> Back to Topics</button>
+                    <h2><i class="fas fa-ear"></i> Hearing Impairment</h2>
+                </div>
+                
+                <div class="content-sections">
+                    <div class="content-section">
+                        <h3>What is Hearing Impairment?</h3>
+                        <p>Some people can't hear sounds the same way others do. They might use sign language, lip reading, or hearing aids to communicate.</p>
+                        <div class="fun-fact">
+                            <i class="fas fa-lightbulb"></i>
+                            <strong>Fun Fact:</strong> Sign language is a complete language with its own grammar and rules!
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>How Can We Help?</h3>
+                        <ul class="help-list">
+                            <li><i class="fas fa-check-circle"></i> Face the person when talking</li>
+                            <li><i class="fas fa-check-circle"></i> Speak clearly but don't shout</li>
+                            <li><i class="fas fa-check-circle"></i> Use gestures and facial expressions</li>
+                            <li><i class="fas fa-check-circle"></i> Be patient and repeat if needed</li>
+                            <li><i class="fas fa-check-circle"></i> Learn some basic sign language</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Let's Learn Some Signs!</h3>
+                        <div class="sign-language-demo">
+                            <div class="sign-card">
+                                <h4>Hello</h4>
+                                <p>Wave your hand like saying hi!</p>
+                            </div>
+                            <div class="sign-card">
+                                <h4>Thank You</h4>
+                                <p>Touch your chin with your fingertips, then move your hand forward</p>
+                            </div>
+                            <div class="sign-card">
+                                <h4>Friend</h4>
+                                <p>Hook your index fingers together</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="learning-content" id="vision-content">
+                <div class="content-header">
+                    <button class="back-btn"><i class="fas fa-arrow-left"></i> Back to Topics</button>
+                    <h2><i class="fas fa-eye"></i> Vision Impairment</h2>
+                </div>
+                
+                <div class="content-sections">
+                    <div class="content-section">
+                        <h3>What is Vision Impairment?</h3>
+                        <p>Some people can't see as well as others. They might use canes, guide dogs, or special tools to help them navigate the world.</p>
+                        <div class="fun-fact">
+                            <i class="fas fa-lightbulb"></i>
+                            <strong>Fun Fact:</strong> Guide dogs are specially trained to help people who are blind or have low vision!
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>How Can We Help?</h3>
+                        <ul class="help-list">
+                            <li><i class="fas fa-check-circle"></i> Introduce yourself when you meet someone</li>
+                            <li><i class="fas fa-check-circle"></i> Ask before helping - don't just grab someone's arm</li>
+                            <li><i class="fas fa-check-circle"></i> Describe what you see around you</li>
+                            <li><i class="fas fa-check-circle"></i> Keep pathways clear of obstacles</li>
+                            <li><i class="fas fa-check-circle"></i> Use words like "left," "right," "forward," "backward"</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Let's Practice!</h3>
+                        <div class="practice-activity">
+                            <p>Try closing your eyes and having a friend guide you around safely. This helps you understand how important clear directions are!</p>
+                            <div class="safety-tips">
+                                <h4>Safety Tips:</h4>
+                                <ul>
+                                    <li>Always ask permission first</li>
+                                    <li>Walk slowly and describe what's ahead</li>
+                                    <li>Stop at stairs and curbs</li>
+                                    <li>Use clear, simple directions</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 PWD United. Made with <i class="fas fa-heart"></i> for inclusive learning.</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const topicCards = document.querySelectorAll('.topic-card');
+            const learningContents = document.querySelectorAll('.learning-content');
+            const topicsSection = document.querySelector('.topics-section');
+            const backBtns = document.querySelectorAll('.back-btn');
+
+            topicCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const topic = this.getAttribute('data-topic');
+                    const content = document.getElementById(topic + '-content');
+                    
+                    topicsSection.style.display = 'none';
+                    
+                    content.style.display = 'block';
+                });
+            });
+
+            backBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    
+                    learningContents.forEach(content => {
+                        content.style.display = 'none';
+                    });
+                    
+                    topicsSection.style.display = 'block';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
